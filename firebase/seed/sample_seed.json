@@ -1,0 +1,17 @@
+{
+  "barangays": [
+    {"id": "bg1", "name": "Barangay San Isidro", "municipality": "Iloilo City", "riskLevel": "MODERATE"}
+  ],
+  "trivia": [
+    {
+      "id": "q1",
+      "question": "True or False: Mosquitoes only breed in dirty water.",
+      "options": ["True", "False"],
+      "answerIndex": 1,
+      "explanation": "Aedes mosquitoes can breed in clean stagnant water."
+    }
+  ],
+  "badges": [
+    {"id": "dengue_defender", "name": "Dengue Defender", "description": "Complete 10 cleanup tasks", "pointsRequired": 100}
+  ]
+}
