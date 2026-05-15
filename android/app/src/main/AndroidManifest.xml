@@ -1,0 +1,5 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="ph.panalipod.bantaydengue">
+    <application android:label="BANTAY-DENGUE" android:name="${applicationName}">
+        <meta-data android:name="com.google.android.geo.API_KEY" android:value="${MAPS_API_KEY}"/>
+    </application>
+</manifest>
